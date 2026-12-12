@@ -1,0 +1,72 @@
+:root {
+  color-scheme: light;
+  font: 16px/1.5 system-ui, sans-serif;
+  color: #152944;
+  background: #eff4f7;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1180px; padding: 44px clamp(16px, 4vw, 36px); margin: auto; }
+header { margin-bottom: 24px; }
+h1 { margin: 4px 0; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.14; }
+h2 { margin-bottom: 0; }
+h3 { margin: 0; }
+p { margin: 4px 0 12px; }
+.brand { color: #00675e; font-weight: 750; }
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 350px) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.results { min-width: 0; }
+.search, article, .empty-results {
+  background: #fff;
+  border: 1px solid #d3e0e8;
+  border-radius: 14px;
+  padding: 23px;
+}
+.search { position: sticky; top: 20px; }
+.search h2, .results h2 { margin-top: 0; }
+.search h2 { margin-bottom: 18px; font-size: 1.25rem; }
+.search form + form { margin-top: 10px; }
+.search button { width: 100%; }
+label { display: block; font-weight: 650; margin-bottom: 6px; }
+input:not([type=checkbox]) {
+  display: block;
+  width: 100%;
+  font: inherit;
+  color: inherit;
+  border: 1px solid #9fb1c2;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+}
+.option { display: flex; gap: 8px; align-items: flex-start; }
+.option input { margin: 4px 0; }
+.hint { color: #425973; font-size: .89rem; }
+button {
+  font: inherit;
+  font-weight: 650;
+  padding: 9px 16px;
+  border: 1px solid #00675e;
+  border-radius: 8px;
+  background: #00675e;
+  color: white;
+  cursor: pointer;
+}
+.secondary { color: #00675e; background: white; }
+:focus-visible { outline: 3px solid #1d6cc0; outline-offset: 2px; }
+.results section + section { margin-top: 24px; }
+.results section > p { color: #425973; overflow-wrap: anywhere; }
+.empty-results > p { margin-bottom: 0; }
+@media (max-width: 760px) {
+  main { padding-top: 24px; }
+  .workspace { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .search { position: static; }
+}
+article { margin: 12px 0; overflow-wrap: anywhere; }
+.score { color: #00675e; font-weight: 650; }
+summary { cursor: pointer; }
+article a { color: #164d89; display: inline-block; margin-top: 10px; }
+.job-id { color: #425973; font-size: .875rem; }

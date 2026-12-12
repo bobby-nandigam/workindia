@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>WorkIndia Job Finder</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">Recruitment Intelligence</p>
+      <h1>Find WorkIndia jobs</h1>
+      <p>See how local listings match your LinkedIn role history.</p>
+    </header>
+    <div class="workspace">
+      <section class="search" aria-labelledby="search-heading">
+        <h2 id="search-heading">Search preferences</h2>
+        <form action="/recommend" method="post">
+          <input type="hidden" name="csrf" value="$csrf">
+          <label for="url">LinkedIn profile URL</label>
+          <input required type="url" id="url" name="url" maxlength="250"
+                 placeholder="https://www.linkedin.com/in/your-name/" value="$url">
+          <label for="city">City</label>
+          <input required id="city" name="city" maxlength="80" placeholder="Hyderabad" value="$city">
+          <label for="keyword">Target role <span class="hint">(optional)</span></label>
+          <input id="keyword" name="keyword" maxlength="80" placeholder="For example, AI engineer" value="$keyword">
+          <p class="hint">Used as the WorkIndia search term when live lookup is needed.</p>
+          <label class="option"><input type="checkbox" name="live" value="yes" $checked>
+            Fetch from Apify if the cache has no suitable match</label>
+          <p class="hint">Cache hits use no API calls. If a live lookup is needed, it uses your saved token and may cost up to USD 0.20 per submission. Uncheck to search offline.</p>
+          <button type="submit">Find suggested jobs</button>
+        </form>
+        <form action="/demo" method="post">
+          <input type="hidden" name="csrf" value="$csrf">
+          <button type="submit" class="secondary">Try the offline demo</button>
+        </form>
+      </section>
+      <div class="results" id="results">
+        $panel
+      </div>
+    </div>
+  </main>
+</body>
+</html>
