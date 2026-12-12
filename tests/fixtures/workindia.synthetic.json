@@ -1,0 +1,23 @@
+[
+  {
+    "job_id": 920000001,
+    "profile_job_title": "Delivery Executive",
+    "branch_company_name": "Synthetic Logistics",
+    "branch_location_city_name": "Hyderabad",
+    "branch_location_name": "Kukatpally",
+    "profile_salary_structure": "₹18,000–₹22,000 per month",
+    "job_experience": "Fresher",
+    "profile_qualification_required": "10th Pass",
+    "employment_type": "Full-time",
+    "source_url": "https://www.workindia.in/jobs/",
+    "collected_at": "2026-12-11T10:00:00Z"
+  },
+  {
+    "job_id": 920000002,
+    "profile_job_title": "Warehouse Associate",
+    "branch_company_name": "Synthetic Warehousing",
+    "branch_location_city_name": "Hyderabad",
+    "source_url": "https://www.workindia.in/jobs/",
+    "collected_at": "2026-12-11T10:00:00Z"
+  }
+]

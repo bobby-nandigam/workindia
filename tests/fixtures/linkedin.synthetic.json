@@ -1,0 +1,12 @@
+[
+  {
+    "publicIdentifier": "synthetic-example",
+    "experience": [
+      {
+        "position": "Delivery Partner",
+        "startDate": {"month": "Jan", "year": 2023},
+        "endDate": {"month": "Dec", "year": 2024}
+      }
+    ]
+  }
+]
